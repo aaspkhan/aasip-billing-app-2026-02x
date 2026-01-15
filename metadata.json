@@ -1,0 +1,5 @@
+{
+  "name": "Annapoorna Restaurant App",
+  "description": "A comprehensive order management system for Annapoorna Restaurant, featuring role-based interfaces for Servers and Chefs, real-time order tracking, order editing, and AI-powered daily sales reporting.",
+  "requestFramePermissions": []
+}
